@@ -1,0 +1,267 @@
+:root {
+  --bg: #160b22;
+  --panel: #241334;
+  --panel-light: #35204b;
+  --accent: #7B2CBF;
+  --accent-strong: #9D7BFF;
+  --background-glow: #B56BFF;
+  --background-glow-rgb: 181, 107, 255;
+  --cyan: #5FE3FF;
+  --pink: #FF9BD2;
+  --pink-light: #FFE4F0;
+  --text: var(--pink-light);
+  --muted: #e1cce3;
+  --border: rgba(157, 123, 255, 0.48);
+  --card-gradient: linear-gradient(110deg, rgba(123, 44, 191, 0.62), rgba(157, 123, 255, 0.52) 34%, rgba(95, 227, 255, 0.48) 68%, rgba(255, 155, 210, 0.56));
+}
+
+body.portfolio-theme {
+  background:
+    radial-gradient(ellipse at 15% 8%, rgba(var(--background-glow-rgb), 0.18), transparent 29%),
+    radial-gradient(ellipse at 82% 14%, rgba(95, 227, 255, 0.44), transparent 36%),
+    radial-gradient(ellipse at 43% 48%, rgba(157, 123, 255, 0.22), transparent 42%),
+    radial-gradient(ellipse at 66% 86%, rgba(255, 155, 210, 0.4), transparent 40%),
+    linear-gradient(125deg, #1a1a2b 0%, #191a2d 40%, #14232d 72%, #241824 100%);
+  background-attachment: fixed;
+}
+
+.portfolio-theme .hero {
+  background: linear-gradient(108deg, rgba(var(--background-glow-rgb), 0.11), rgba(157, 123, 255, 0.22) 32%, rgba(95, 227, 255, 0.3) 68%, rgba(255, 155, 210, 0.24));
+  border-bottom: 1px solid rgba(95, 227, 255, 0.28);
+}
+
+.portfolio-theme .hero::before {
+  background:
+    radial-gradient(circle at 17% 28%, rgba(var(--background-glow-rgb), 0.16), transparent 34%),
+    radial-gradient(circle at 48% 12%, rgba(157, 123, 255, 0.25), transparent 31%),
+    radial-gradient(circle at 82% 18%, rgba(95, 227, 255, 0.42), transparent 30%),
+    radial-gradient(circle at 65% 94%, rgba(255, 155, 210, 0.34), transparent 34%);
+}
+
+.portfolio-theme .hero-decor {
+  background: rgba(95, 227, 255, 0.34);
+  box-shadow: -180px 100px 100px rgba(255, 155, 210, 0.3), -320px 20px 110px rgba(157, 123, 255, 0.22);
+}
+
+.portfolio-theme .eyebrow {
+  color: var(--cyan);
+  text-shadow: 0 0 18px rgba(95, 227, 255, 0.42);
+}
+
+.portfolio-theme .hero h1,
+.portfolio-theme .entete-episode h1 {
+  color: var(--pink-light);
+  text-shadow: 0 4px 28px rgba(255, 155, 210, 0.18);
+}
+
+.portfolio-theme .about,
+.portfolio-theme .projects,
+.portfolio-theme .contact,
+.portfolio-theme .page-episode,
+.portfolio-theme .dashboard,
+.portfolio-theme .application-form {
+  background:
+    radial-gradient(ellipse at 8% 18%, rgba(var(--background-glow-rgb), 0.08), transparent 34%),
+    radial-gradient(ellipse at 88% 20%, rgba(95, 227, 255, 0.24), transparent 38%),
+    radial-gradient(ellipse at 58% 100%, rgba(255, 155, 210, 0.22), transparent 42%),
+    linear-gradient(115deg, rgba(40, 31, 55, 0.86), rgba(29, 29, 47, 0.84) 56%, rgba(22, 39, 47, 0.86));
+  border: 1px solid var(--border);
+  box-shadow: 0 22px 65px rgba(8, 3, 15, 0.3), 0 0 30px rgba(123, 44, 191, 0.16);
+}
+
+.portfolio-theme .application-form fieldset {
+  border-color: var(--border);
+  background: rgba(24, 18, 38, 0.38);
+}
+
+.portfolio-theme .application-form legend {
+  color: var(--cyan);
+  text-shadow: 0 0 18px rgba(95, 227, 255, 0.25);
+}
+
+.portfolio-theme .application-form input:not([type="checkbox"]),
+.portfolio-theme .application-form select,
+.portfolio-theme .application-form textarea {
+  border-color: rgba(157, 123, 255, 0.48);
+  background: rgba(22, 11, 34, 0.82);
+  color: var(--pink-light);
+}
+
+.portfolio-theme .application-form input::placeholder {
+  color: var(--muted);
+}
+
+.portfolio-theme .application-form input:focus,
+.portfolio-theme .application-form select:focus,
+.portfolio-theme .application-form textarea:focus {
+  outline-color: var(--cyan);
+}
+
+.portfolio-theme .application-form input[type="checkbox"] {
+  accent-color: var(--accent-strong);
+}
+
+.portfolio-theme .notice {
+  border-color: var(--border);
+  background: rgba(36, 19, 52, 0.82);
+  color: var(--pink-light);
+}
+
+.portfolio-theme .notice-success {
+  border-color: rgba(95, 227, 255, 0.5);
+  background: rgba(95, 227, 255, 0.1);
+}
+
+.portfolio-theme .notice-error {
+  border-color: rgba(255, 155, 210, 0.58);
+  background: rgba(255, 155, 210, 0.1);
+}
+
+.portfolio-theme .section h2 {
+  color: var(--pink-light);
+  text-shadow: 0 2px 20px rgba(157, 123, 255, 0.3);
+}
+
+.portfolio-theme .stats div,
+.portfolio-theme .card {
+  background-color: rgba(24, 18, 38, 0.82);
+  background-image: var(--card-gradient);
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  background-position: left center;
+}
+
+.portfolio-theme .stats div {
+  background-color: rgba(24, 18, 38, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.portfolio-theme .stats div:nth-child(2) {
+  background-position: center center;
+}
+
+.portfolio-theme .stats div:nth-child(1) {
+  background-position: center top;
+}
+
+.portfolio-theme .stats div:nth-child(3) {
+  background-position: right center;
+}
+
+.portfolio-theme .stats strong {
+  color: #FFFFFF;
+}
+
+.portfolio-theme .card {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 14px 34px rgba(8, 3, 15, 0.24);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.portfolio-theme .card:nth-child(3n + 2) {
+  background-position: center center;
+}
+
+.portfolio-theme .card:nth-child(3n) {
+  background-position: right center;
+}
+
+.portfolio-theme .card:hover {
+  transform: translateY(-5px);
+  border-color: var(--pink-light);
+  box-shadow: 0 20px 42px rgba(8, 3, 15, 0.38), 0 0 22px rgba(157, 123, 255, 0.2);
+}
+
+.portfolio-theme .button {
+  background: linear-gradient(135deg, var(--accent), #8f4ad0);
+  border: 1px solid rgba(255, 228, 240, 0.2);
+  box-shadow: 0 8px 26px rgba(123, 44, 191, 0.42);
+}
+
+.portfolio-theme .button:hover,
+.portfolio-theme button:hover {
+  filter: brightness(1.15);
+}
+
+.portfolio-theme .button.outline {
+  background: rgba(123, 44, 191, 0.18);
+  border-color: var(--accent-strong);
+}
+
+.portfolio-theme .bouton-indisponible {
+  background: var(--pink);
+  color: #32152b;
+  box-shadow: 0 0 24px rgba(255, 155, 210, 0.28);
+}
+
+.portfolio-theme .bouton-indisponible:hover {
+  background: var(--pink-light);
+}
+
+.portfolio-theme .fenetre-episodes,
+.portfolio-theme .fenetre-indisponible {
+  background: linear-gradient(130deg, #35204b, #202038 62%, #1c3038);
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.6), 0 0 38px rgba(123, 44, 191, 0.28);
+}
+
+.portfolio-theme .liste-episodes a {
+  background: rgba(123, 44, 191, 0.22);
+  border-color: rgba(157, 123, 255, 0.42);
+}
+
+.portfolio-theme .liste-episodes a:hover {
+  background: rgba(95, 227, 255, 0.16);
+  border-color: var(--cyan);
+}
+
+.portfolio-theme .texte-episode {
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(123, 44, 191, 0.1), transparent 42%),
+    radial-gradient(ellipse at 100% 0%, rgba(95, 227, 255, 0.2), transparent 38%),
+    radial-gradient(ellipse at 56% 100%, rgba(255, 155, 210, 0.1), transparent 42%),
+    linear-gradient(110deg, rgba(13, 12, 24, 0.93), rgba(20, 21, 34, 0.92) 58%, rgba(13, 27, 34, 0.92));
+  border-color: rgba(95, 227, 255, 0.44);
+  color: var(--pink-light);
+}
+
+.portfolio-theme .etat-episode {
+  color: var(--cyan);
+}
+
+.portfolio-theme footer {
+  color: var(--pink-light);
+}
+
+@media (max-width: 640px) {
+  .portfolio-theme .hero {
+    background: linear-gradient(160deg, rgba(123, 44, 191, 0.18), rgba(95, 227, 255, 0.28) 62%, rgba(255, 155, 210, 0.24));
+  }
+}
+
+@media (max-width: 900px) {
+  .portfolio-theme .stats div,
+  .portfolio-theme .card {
+    background-size: 100% 300%;
+  }
+
+  .portfolio-theme .stats div:nth-child(2) {
+    background-position: center center;
+  }
+
+  .portfolio-theme .stats div:nth-child(3) {
+    background-position: center bottom;
+  }
+
+  .portfolio-theme .card:nth-child(1) { background-size: 100% 1000%; background-position: center top; }
+  .portfolio-theme .card:nth-child(2) { background-size: 100% 1000%; background-position: center 11.11%; }
+  .portfolio-theme .card:nth-child(3) { background-size: 100% 1000%; background-position: center 22.22%; }
+  .portfolio-theme .card:nth-child(4) { background-size: 100% 1000%; background-position: center 33.33%; }
+  .portfolio-theme .card:nth-child(5) { background-size: 100% 1000%; background-position: center 44.44%; }
+  .portfolio-theme .card:nth-child(6) { background-size: 100% 1000%; background-position: center 55.56%; }
+  .portfolio-theme .card:nth-child(7) { background-size: 100% 1000%; background-position: center 66.67%; }
+  .portfolio-theme .card:nth-child(8) { background-size: 100% 1000%; background-position: center 77.78%; }
+  .portfolio-theme .card:nth-child(9) { background-size: 100% 1000%; background-position: center 88.89%; }
+  .portfolio-theme .card:nth-child(10) { background-size: 100% 1000%; background-position: center bottom; }
+}
